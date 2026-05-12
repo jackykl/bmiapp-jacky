@@ -1,0 +1,20 @@
+{
+  "name": "BMI 計算器 — 健康紀錄 PWA",
+  "short_name": "BMI 計算器",
+  "description": "使用 Ionic 介面計算 BMI、分類體位並於本機儲存紀錄的漸進式網頁應用程式。",
+  "lang": "zh-Hant",
+  "theme_color": "#2f6fed",
+  "background_color": "#f4f5f8",
+  "display": "standalone",
+  "orientation": "portrait",
+  "scope": "./",
+  "start_url": "./index.html",
+  "icons": [
+    {
+      "src": "appicon.png",
+      "type": "image/png",
+      "sizes": "500x500",
+      "purpose": "any maskable"
+    }
+  ]
+}
